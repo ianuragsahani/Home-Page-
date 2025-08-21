@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtual Pet App</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-paw"></i> Virtual Pet App</h1>
+            <div class="stats">
+                <div class="stat-item">
+                    <i class="fas fa-heart"></i>
+                    <span id="happiness">100</span>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-utensils"></i>
+                    <span id="hunger">100</span>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-bed"></i>
+                    <span id="energy">100</span>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-star"></i>
+                    <span id="level">1</span>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <div class="pet-container">
+                <div class="pet" id="pet">
+                    <div class="pet-body">
+                        <div class="pet-head">
+                            <div class="eyes">
+                                <div class="eye left-eye"></div>
+                                <div class="eye right-eye"></div>
+                            </div>
+                            <div class="nose"></div>
+                            <div class="mouth"></div>
+                        </div>
+                        <div class="pet-ears">
+                            <div class="ear left-ear"></div>
+                            <div class="ear right-ear"></div>
+                        </div>
+                    </div>
+                    <div class="pet-message" id="petMessage">Hello! I'm your new pet!</div>
+                </div>
+            </div>
+
+            <div class="actions">
+                <button class="action-btn" id="feedBtn">
+                    <i class="fas fa-utensils"></i>
+                    Feed
+                </button>
+                <button class="action-btn" id="playBtn">
+                    <i class="fas fa-gamepad"></i>
+                    Play
+                </button>
+                <button class="action-btn" id="sleepBtn">
+                    <i class="fas fa-bed"></i>
+                    Sleep
+                </button>
+                <button class="action-btn" id="cleanBtn">
+                    <i class="fas fa-bath"></i>
+                    Clean
+                </button>
+            </div>
+
+            <div class="inventory">
+                <h3>Inventory</h3>
+                <div class="items">
+                    <div class="item" data-item="food">
+                        <i class="fas fa-apple-alt"></i>
+                        <span>Food: <span id="foodCount">5</span></span>
+                    </div>
+                    <div class="item" data-item="toy">
+                        <i class="fas fa-bone"></i>
+                        <span>Toy: <span id="toyCount">3</span></span>
+                    </div>
+                    <div class="item" data-item="medicine">
+                        <i class="fas fa-pills"></i>
+                        <span>Medicine: <span id="medicineCount">2</span></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="shop">
+                <h3>Shop</h3>
+                <div class="shop-items">
+                    <button class="shop-btn" data-item="food" data-cost="10">
+                        <i class="fas fa-apple-alt"></i>
+                        Buy Food ($10)
+                    </button>
+                    <button class="shop-btn" data-item="toy" data-cost="15">
+                        <i class="fas fa-bone"></i>
+                        Buy Toy ($15)
+                    </button>
+                    <button class="shop-btn" data-item="medicine" data-cost="25">
+                        <i class="fas fa-pills"></i>
+                        Buy Medicine ($25)
+                    </button>
+                </div>
+                <div class="money">
+                    <i class="fas fa-coins"></i>
+                    Money: $<span id="money">100</span>
+                </div>
+            </div>
+        </main>
+
+        <div class="notifications" id="notifications"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
